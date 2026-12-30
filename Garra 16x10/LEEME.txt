@@ -1,0 +1,15 @@
+﻿GARRA FÚTBOL   |   16:10 PORTABLE   |   WINDOWS
+
+1. Extraé la carpeta completa a un lugar donde puedas guardar archivos.
+2. Hacé doble clic en «Garra 16x10.exe» dentro de esa carpeta.
+3. Para cambiar entre ventana y pantalla completa, entrá en Opciones > Pantalla.
+
+Para llevarte tu progreso, cerrá el juego y copiá la carpeta completa.
+La partida y las preferencias se guardan en Datos\Partidas\garrafutbol.dat.
+El ZIP contiene una copia del progreso del día en que se creó.
+Si lo volvés a extraer, elegí una carpeta nueva para conservar tus avances.
+
+La cancha usa un área de 480 × 300 con proporción 16:10. En una pantalla de
+1920 × 1200 se escala por cuatro. Algunas imágenes de presentación mantienen
+su formato original. El juego necesita Windows con soporte para aplicaciones
+de 32 bits y DirectX 9. La biblioteca de audio de Creative va incluida.
