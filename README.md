@@ -1,10 +1,10 @@
-# Garra Fútbol Portable
+# Garra Fútbol Enhanced Edition
 
 Versión no oficial para Windows con pantalla panorámica **16:9 y 16:10**, tanteador ajustado y controles configurables para **dos mandos de Xbox**. El juego guarda las partidas y las preferencias en su propia carpeta.
 
 ## Empezar a jugar
 
-1. En GitHub, elegí **Code → Download ZIP** y extraé el archivo completo en una carpeta donde puedas guardar archivos.
+1. Descargá el [ZIP de la última versión](https://github.com/brunoottonelli/garra-futbol-enhanced/releases/latest) y extraelo completo en una carpeta donde puedas guardar archivos.
 2. Abrí **`Garra adaptable/Jugar.exe`**.
 3. Dejá **Automático** y **Pantalla completa**, o elegí un tamaño de ventana. Pulsá **Jugar**.
 
