@@ -1,2 +1,4 @@
-* text=auto
-"Garra 16x10/**" -text
+* text=auto eol=lf
+"Garra adaptable/**" -text
+.gitattributes export-ignore
+.gitignore export-ignore

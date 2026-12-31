@@ -1,5 +1,12 @@
-/Garra 16x10/Datos/Partidas/
-/Garra 16x10 Portable.zip
-/Jugar Garra 16x10.lnk
-/garra-futbol-es-win.exe
+# Partidas y preferencias de cada PC
+/Garra adaptable/Datos/
+
+# Paquetes y archivos temporales
 /build/
+*.zip
+*.bak
+*.tmp
+*.lnk
+Thumbs.db
+Desktop.ini
+.DS_Store
