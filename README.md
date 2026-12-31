@@ -1,4 +1,4 @@
-# Garra Fútbol Enhanced Edition
+# ⚽ Garra Fútbol Enhanced Edition
 
 Versión no oficial para Windows con pantalla panorámica **16:9 y 16:10**, tanteador ajustado y controles configurables para **dos mandos de Xbox**. El juego guarda las partidas y las preferencias en su propia carpeta.
 
